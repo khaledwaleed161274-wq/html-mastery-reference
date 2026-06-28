@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Ultimate HTML Complete Reference Guide">
+    <title>The Ultimate HTML Mastery Cheat-Sheet</title>
+</head>
+<body>
+
+    <!-- 1. HEADER & NAVIGATION (Semantic Layout) -->
+    <header>
+        <h1>The Ultimate HTML Master Reference</h1>
+        <p>A comprehensive, pure HTML documentation created to cover every essential concept.</p>
+        <hr>
+        <nav>
+            <h3>Table of Contents</h3>
+            <ol>
+                <li><a href="#metadata">Document Metadata & Head Elements</a></li>
+                <li><a href="#text-typography">Text Typography & Semantics</a></li>
+                <li><a href="#lists-structures">Lists & Definition Structures</a></li>
+                <li><a href="#multimedia">Multimedia, Images & Embedding</a></li>
+                <li><a href="#data-tables">Advanced Data Tables</a></li>
+                <li><a href="#interactive-forms">The Ultimate Interactive Form</a></li>
+            </ol>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+        <!-- 2. METADATA SECTION -->
+        <section id="metadata">
+            <h2>1. Document Metadata & Head Elements</h2>
+            <p>The <code>&lt;head&gt;</code> section contains machine-readable information (metadata) about the page.</p>
+            <ul>
+                <li><code>&lt;meta charset="UTF-8"&gt;</code>: Defines the character encoding for the document (supports almost all characters and symbols).</li>
+                <li><code>&lt;meta name="viewport" content="..."&gt;</code>: Controls the page dimensions and scaling on mobile screens.</li>
+            </ul>
+        </section>
+        <br><a href="#">Back to Top ↑</a>
+        <hr>
+
+        <!-- 3. TEXT & TYPOGRAPHY SECTION -->
+        <section id="text-typography">
+            <h2>2. Text Typography & Semantics</h2>
+            <p>HTML provides a rich set of tags to give structure and meaning to text content.</p>
+            
+            <h1>Heading 1 (Main Title)</h1>
+            <h2>Heading 2 (Section Title)</h2>
+            <h3>Heading 3 (Subsection)</h3>
+            
+            <p>This is a standard paragraph. Inside it, we can use <strong>strong text for importance</strong>, <em>emphasized text for stress</em>, <mark>marked text for highlighting</mark>, and <small>small text for side comments</small>.</p>
+            
+            <blockquote>
+                "Blockquotes are used to indicate a section of content that is quoted from another source."
+                <cite>— MDN Web Docs</cite>
+            </blockquote>
+
+            <p>To display code snippets safely, we use the preformatted tag:</p>
+<pre>
+function helloWorld() {
+    console.log("Hello, HTML Mastery!");
+}
+</pre>
+        </section>
+        <br><a href="#">Back to Top ↑</a>
+        <hr>
+
+        <!-- 4. LISTS SECTION -->
+        <section id="lists-structures">
+            <h2>3. Lists & Description Structures</h2>
+            
+            <h3>Unordered List (Bullet points)</h3>
+            <ul>
+                <li>Front-end Development</li>
+                <li>Back-end Development</li>
+            </ul>
+
+            <h3>Ordered List (Numbered items)</h3>
+            <ol type="A">
+                <li>Analyze Requirements</li>
+                <li>Write Clean HTML Code</li>
+                <li>Validate Layout</li>
+            </ol>
+
+            <h3>Description List (Perfect for Glossaries/Dictionaries)</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language, the standard markup language for documents designed to be displayed in a web browser.</dd>
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets, used for describing the presentation of a document.</dd>
+            </dl>
+        </section>
+        <br><a href="#">Back to Top ↑</a>
+        <hr>
+
+        <!-- 5. MULTIMEDIA SECTION -->
+        <section id="multimedia">
+            <h2>4. Multimedia, Images & Embedding</h2>
+            
+            <h3>Semantic Image with Caption</h3>
+            <figure>
+                <!-- Using a standard placeholder image -->
+                <img src="https://via.placeholder.com/400x200" alt="HTML5 Official Logo Placeholder" width="400">
+                <figcaption>Figure 1: Standard web placeholder illustration.</figcaption>
+            </figure>
+
+            <h3>Audio Player</h3>
+            <audio controls>
+                <source src="audio-file.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+            <h3>Video Player</h3>
+            <video width="400" controls poster="https://via.placeholder.com/400x200">
+                <source src="video-file.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <h3>Inline Frame (Embedding External Websites/Maps)</h3>
+            <p>Embedding Wikipedia as an external source:</p>
+            <iframe src="https://example.com" width="100%" height="200" title="External Resource Frame"></iframe>
+        </section>
+        <br><a href="#">Back to Top ↑</a>
+        <hr>
+
+        <!-- 6. TABLES SECTION -->
+        <section id="data-tables">
+            <h2>5. Advanced Data Tables</h2>
+            <p>Tables should be structured using <code>thead</code>, <code>tbody</code>, and <code>tfoot</code> for maximum semantic value.</p>
+            
+            <table border="1" cellpadding="10" cellspacing="0">
+                <caption>Table 1: HTML Element Categories & Usage</caption>
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Element Tag</th>
+                        <th>Primary Purpose</th>
+                        <th>Display Type</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Structural</td>
+                        <td><code>&lt;div&gt;</code></td>
+                        <td>Generic block-level container</td>
+                        <td>Block</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;span&gt;</code></td>
+                        <td>Generic inline-level container</td>
+                        <td>Inline</td>
+                    </tr>
+                    <tr>
+                        <td>Interactive</td>
+                        <td><code>&lt;a&gt;</code></td>
+                        <td>Creates hyperlinks to webpages or anchors</td>
+                        <td>Inline</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">Total Categories covered: 2 structural, 1 interactive.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <br><a href="#">Back to Top ↑</a>
+        <hr>
+
+        <!-- 7. THE MASTER FORM SECTION -->
+        <section id="interactive-forms">
+            <h2>6. The Ultimate Interactive Form</h2>
+            <p>Forms are the backbone of user interaction. Below is a comprehensive setup showcasing almost every input type available in native HTML.</p>
+            
+            <form action="https://httpbin.org/post" method="POST" enctype="multipart/form-data">
+                
+                <!-- Account Credentials Group -->
+                <fieldset>
+                    <legend>Account Security</legend>
+                    <p>
+                        <label for="user-email">Email Address:</label>
+                        <input type="email" id="user-email" name="userEmail" placeholder="name@example.com" required>
+                    </p>
+                    <p>
+                        <label for="user-password">Password:</label>
+                        <input type="password" id="user-password" name="userPassword" minlength="8" required>
+                    </p>
+                </fieldset>
+                
+                <br>
+
+                <!-- Personal Profile Group -->
+                <fieldset>
+                    <legend>Personal Profile Data</legend>
+                    <p>
+                        <label for="birth-date">Date of Birth:</label>
+                        <input type="date" id="birth-date" name="birthDate">
+                    </p>
+                    <p>
+                        <label for="experience-level">Skill Level (Range 1-10):</label>
+                        <input type="range" id="experience-level" name="experienceLevel" min="1" max="10" value="5">
+                    </p>
+                    <p>
+                        <label for="theme-color">Choose your favorite brand color:</label>
+                        <input type="color" id="theme-color" name="themeColor" value="#0000ff">
+                    </p>
+                    <p>
+                        <label for="cv-file">Upload your CV/Certificate (PDF format):</label>
+                        <input type="file" id="cv-file" name="cvFile" accept=".pdf">
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Selections & Choices Group -->
+                <fieldset>
+                    <legend>Preferences & Selections</legend>
+                    
+                    <!-- Radio Buttons (Single Choice) -->
+                    <p>Select your track preference:</p>
+                    <input type="radio" id="track-fe" name="track" value="frontend" checked>
+                    <label for="track-fe">Front-End Engineering</label><br>
+                    <input type="radio" id="track-be" name="track" value="backend">
+                    <label for="track-be">Back-End Engineering</label>
+                    
+                    <!-- Checkboxes (Multiple Choices) -->
+                    <p>Technologies you know:</p>
+                    <input type="checkbox" id="tech-html" name="tech[]" value="html" checked>
+                    <label for="tech-html">HTML5</label><br>
+                    <input type="checkbox" id="tech-css" name="tech[]" value="css">
+                    <label for="tech-css">CSS3</label><br>
+                    <input type="checkbox" id="tech-js" name="tech[]" value="js">
+                    <label for="tech-js">JavaScript</label>
+
+                    <!-- Dropdown Select -->
+                    <p>
+                        <label for="country-select">Country of Residence:</label>
+                        <select id="country-select" name="country">
+                            <option value="">-- Please choose an option --</option>
+                            <option value="EG">Egypt</option>
+                            <option value="SA">Saudi Arabia</option>
+                            <option value="US">United States</option>
+                        </select>
+                    </p>
+
+                    <!-- Text Area -->
+                    <p>
+                        <label for="bio-textarea">Short Professional Bio:</label><br>
+                        <textarea id="bio-textarea" name="bio" rows="5" cols="40" placeholder="Tell us about your coding journey..."></textarea>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- Form Actions -->
+                <div>
+                    <button type="button" onclick="alert('You clicked a standard button!')">Standard Action</button>
+                    <button type="reset">Reset Fields</button>
+                    <button type="submit">Submit Reference Form</button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+    <!-- 8. FOOTER SECTION -->
+    <footer>
+        <p>&copy; 2026 Code Engine Reference. Built by Khaled. All HTML semantics respected.</p>
+    </footer>
+
+</body>
+</html>
